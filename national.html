@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>National Day Celebration</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#87CEEB,#E6F7FF,#FFF8DC);
+    overflow-x:hidden;
+}
+
+/* Cover Page */
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+    padding:20px;
+}
+
+/* Decorative Flowers */
+.flower{
+    position:absolute;
+    width:130px;
+    animation:float 4s ease-in-out infinite;
+}
+
+.top-left{
+    top:20px;
+    left:20px;
+}
+
+.top-right{
+    top:20px;
+    right:20px;
+}
+
+.bottom-left{
+    bottom:20px;
+    left:20px;
+}
+
+.bottom-right{
+    bottom:20px;
+    right:20px;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+
+.card{
+    background:rgba(255,255,255,0.85);
+    backdrop-filter:blur(10px);
+    padding:50px;
+    border-radius:30px;
+    max-width:900px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.15);
+}
+
+.card h1{
+    font-size:4rem;
+    color:#d97706;
+    margin-bottom:15px;
+}
+
+.card h2{
+    color:#0066cc;
+    margin-bottom:20px;
+}
+
+.card p{
+    font-size:1.2rem;
+    color:#444;
+    line-height:1.8;
+}
+
+/* Gallery */
+.gallery{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.gallery h2{
+    color:#ff6b35;
+    font-size:3rem;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:.4s;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.grid img:hover{
+    transform:scale(1.05);
+}
+
+/* Celebration Banner */
+.banner{
+    background:linear-gradient(90deg,#FFD700,#FFA500,#FF69B4);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.banner h2{
+    font-size:2.8rem;
+    margin-bottom:15px;
+}
+
+.banner p{
+    max-width:800px;
+    margin:auto;
+    font-size:1.2rem;
+}
+
+/* Footer */
+footer{
+    background:#0066cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    .card h1{
+        font-size:2.5rem;
+    }
+
+    .flower{
+        width:80px;
+    }
+
+    .card{
+        padding:30px;
+    }
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+    <img class="flower top-left"
+    src="https://cdn.pixabay.com/photo/2016/03/31/19/14/flower-1294770_1280.png">
+
+    <img class="flower top-right"
+    src="https://cdn.pixabay.com/photo/2016/03/31/19/14/flower-1294770_1280.png">
+
+    <img class="flower bottom-left"
+    src="https://cdn.pixabay.com/photo/2016/03/31/19/14/flower-1294770_1280.png">
+
+    <img class="flower bottom-right"
+    src="https://cdn.pixabay.com/photo/2016/03/31/19/14/flower-1294770_1280.png">
+
+    <div class="card">
+        <h1>🌸 Happy National Day 🌸</h1>
+        <h2>Celebrating Unity, Peace & Happiness</h2>
+
+        <p>
+            Today we celebrate the spirit of our nation,
+            our culture, and our shared dreams for the future.
+            May this National Day bring joy, prosperity,
+            and pride to everyone.
+        </p>
+    </div>
+
+</section>
+
+<section class="gallery">
+
+    <h2>📸 Celebration Gallery</h2>
+
+    <div class="grid">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=800&q=80">
+    </div>
+
+</section>
+
+<section class="banner">
+    <h2>🎉 National Day Celebration 🎉</h2>
+    <p>
+        Together we celebrate our heritage, achievements,
+        and the bright future of our nation.
+    </p>
+</section>
+
+<footer>
+    🇧🇹 Happy National Day 🇧🇹
+</footer>
+
+</body>
+</html>
